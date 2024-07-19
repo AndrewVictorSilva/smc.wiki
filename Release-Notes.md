@@ -20,7 +20,7 @@
 
 ### Links Úteis 🔗
 
-- [Documentação do Projeto](https://github.com/AndrewVictorSilva/smc/wiki/Customer-Governance-Portal)
+- [Documentação do Projeto](https://github.com/AndrewVictorSilva/smc/wiki)
 - [Repositório GitHub](https://github.com/AndrewVictorSilva/smc)
 
 ### Notas Adicionais 📋
